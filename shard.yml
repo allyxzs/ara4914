@@ -1,0 +1,10 @@
+name: ara4914
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Interior Color Curator — interior color curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4914, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4914:
+    main: src/main.cr
